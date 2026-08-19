@@ -1,0 +1,11 @@
+name = "portfolio-geo-redirect"
+main = "src/worker.js"
+compatibility_date = "2026-08-01"
+
+# Fill in once the domain is added to Cloudflare (nameservers pointed at
+# Cloudflare, DNS record proxied — orange cloud) and replace the domain:
+# routes = [
+#   { pattern = "yourdomain.com/", zone_name = "yourdomain.com" },
+#   { pattern = "yourdomain.com/ru", zone_name = "yourdomain.com" },
+#   { pattern = "yourdomain.com/ru/", zone_name = "yourdomain.com" },
+# ]
